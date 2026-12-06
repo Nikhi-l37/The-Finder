@@ -2,10 +2,10 @@
   "name": "server",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "index1000.js",
   "scripts": {
     "dev": "nodemon index.js",
-    "start": "node index.js",
+    "start": "node indsklnssex.js",
     "setup": "node setup-check.js",
     "troubleshoot": "node troubleshoot.js",
     "migrate:v3": "node scripts/migrate_v3.js",
