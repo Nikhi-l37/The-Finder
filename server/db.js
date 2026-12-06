@@ -70,3 +70,6 @@ pool.on('remove', (client) => {
 module.exports = pool;
 
 
+
+// const dbUrl = "postgres://admin:MyRealPass123@db.example.com:5432/app";
+// const googleKey = "AIzaSyDummyFakeTestKey1234567890abcdef";
